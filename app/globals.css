@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+/* ===== THEME: Emerald + Slate =====
+   Change these tokens to rebrand color per client. */
+:root {
+  --brand: #059669;          /* emerald-600 */
+  --brand-dark: #047857;     /* emerald-700 */
+  --brand-light: #ecfdf5;    /* emerald-50 */
+  --brand-ring: #a7f3d0;     /* emerald-200 */
+  --ink: #0f172a;            /* slate-900 */
+  --muted: #64748b;          /* slate-500 */
+  --border: #e2e8f0;         /* slate-200 */
+  --bg: #f8fafc;             /* slate-50 */
+  --surface: #ffffff;
+  --green: #059669;
+  --green-light: #d1fae5;
+  --red: #dc2626;
+  --red-light: #fee2e2;
+  --amber: #d97706;
+  --amber-light: #fef3c7;
+}
+
+@theme inline {
+  --color-brand: var(--brand);
+  --color-brandd: var(--brand-dark);
+  --color-brandl: var(--brand-light);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-bd: var(--border);
+  --color-bg: var(--bg);
+  --font-sans: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+html, body {
+  background: var(--bg);
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #cbd5e1 transparent;
+}
+*::-webkit-scrollbar { width: 8px; height: 8px; }
+*::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 8px; }
+*::-webkit-scrollbar-track { background: transparent; }
+
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+.animate-fadein { animation: fadeIn 0.25s ease-out; }
